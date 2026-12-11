@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Report E: RadioactiveDecay half-lives in the files, line length, and README_RDM format.
+Report D, side note (formerly report E): RadioactiveDecay half-lives in the files, line length, and README_RDM format.
 
   1. 'P'-line half-lives that differ by more than 1 % from ENSDFSTATE
      (G4VRadioactiveDecay::LoadDecayTable ignores them), and the same for
